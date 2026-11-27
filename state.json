@@ -318,7 +318,8 @@
     "1136897661",
     "1145124091",
     "1146155171",
-    "1150207991"
+    "1150207991",
+    "1142258681"
   ],
   "titles": [
     "Ninho:mils4",
@@ -639,7 +640,8 @@
     "Leto:quotidiendubendo",
     "L2B:çafaitmal",
     "Ninho:mils4",
-    "Bouss:hypnotisé"
+    "Bouss:hypnotisé",
+    "Gazo:select"
   ],
   "videos": [],
   "news": [
@@ -955,14 +957,15 @@
       }
     },
     "2026-11": {
-      "releases": 11,
+      "releases": 12,
       "per_artist": {
         "L2B": 3,
         "Tiakola": 2,
         "Ninho": 1,
         "SDM": 3,
         "Leto": 1,
-        "Bouss": 1
+        "Bouss": 1,
+        "Gazo": 1
       }
     }
   }
