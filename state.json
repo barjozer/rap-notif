@@ -319,7 +319,15 @@
     "1145124091",
     "1146155171",
     "1150207991",
-    "1142258681"
+    "1142258681",
+    "1153799241",
+    "1145156811",
+    "1153491181",
+    "1153491231",
+    "1153799141",
+    "1153799161",
+    "1153799201",
+    "1153799271"
   ],
   "titles": [
     "Ninho:mils4",
@@ -641,7 +649,15 @@
     "L2B:çafaitmal",
     "Ninho:mils4",
     "Bouss:hypnotisé",
-    "Gazo:select"
+    "Gazo:select",
+    "Tiakola:lovestory",
+    "L2B:vision",
+    "Leto:rueandrébréchet",
+    "Leto:kiffeuse",
+    "Leto:estcequetesbranché",
+    "Leto:flashgordon",
+    "Leto:baddies",
+    "Leto:danslapeau"
   ],
   "videos": [],
   "news": [
@@ -957,13 +973,13 @@
       }
     },
     "2026-11": {
-      "releases": 12,
+      "releases": 20,
       "per_artist": {
-        "L2B": 3,
-        "Tiakola": 2,
+        "L2B": 4,
+        "Tiakola": 3,
         "Ninho": 1,
         "SDM": 3,
-        "Leto": 1,
+        "Leto": 7,
         "Bouss": 1,
         "Gazo": 1
       }
