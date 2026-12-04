@@ -327,7 +327,10 @@
     "1153799141",
     "1153799161",
     "1153799201",
-    "1153799271"
+    "1153799271",
+    "1159071771",
+    "1145012121",
+    "1158800421"
   ],
   "titles": [
     "Ninho:mils4",
@@ -657,7 +660,10 @@
     "Leto:estcequetesbranché",
     "Leto:flashgordon",
     "Leto:baddies",
-    "Leto:danslapeau"
+    "Leto:danslapeau",
+    "Bouss:jpeuxpasreculer",
+    "L2B:vod",
+    "Gazo:nolove"
   ],
   "videos": [],
   "news": [
@@ -856,7 +862,9 @@
     "CBMijAFBVV95cUxPWUJhdldrMHhjR29HS0JjaEhwWXZmOTlFNjJHclVCN3NNamF2ZWJ0RDk3SFdkQTVvZS1nZ2ZQN3AwcEdhN05Nbmo5cmdpbWpWclo3N08xcDZTQVpSbmw4YjA0VXVQWGhnMnBVVThRU1luWTdXOEFEQkszcTdjRVY4aUlySW5OTEtkVWVicw",
     "CBMid0FVX3lxTFB3UXU4UWVyTGI2THFINUxiTmxKLVVmeFV6VVlNUk1vUHRwdFNFbF9nVWpXYy1yUS1CVTAtVGtVSV9tTWY1ZWRJTnhKNG5YS1Fzb196MndKV0RXMW1zX18zUGE2WUNadElQcGtSejVKeHV1ZmtYR3Q4",
     "CBMidEFVX3lxTE9CdUNFX0tZYWdPU2RUNzhuLXpKVkZDU0V3TFAwV2EwSDA1b3hwRmN1NDc3TW5vYVc4RTZHY3ZoeFgyNDV3bUNfVWpkNHZxUVp0aE01aWRRQ0RZQUxuS0xIWmRTRjNFbXRlZFc1M1V4bGpEbVhi",
-    "CBMiogFBVV95cUxOelhWNUVvYW9aeFlSaXlZYTVHckV0bVNMenkyUGlGaUpDYnNKRXg1Rm1EbDdwOFlWNEdvRC1lMExZUjZwUHhyYzBfR0dtb21DTDZ1YkNPQ0VjbHV3cnI1VUVWOWVjQ0JyZjlkMWlJVTNpejBKSXVKWmtJVHpDY1hoR1JzenBoU0JLWnlXRTdrNnZpY056SVJDTVpPRVNmQ2FVZUE"
+    "CBMiogFBVV95cUxOelhWNUVvYW9aeFlSaXlZYTVHckV0bVNMenkyUGlGaUpDYnNKRXg1Rm1EbDdwOFlWNEdvRC1lMExZUjZwUHhyYzBfR0dtb21DTDZ1YkNPQ0VjbHV3cnI1VUVWOWVjQ0JyZjlkMWlJVTNpejBKSXVKWmtJVHpDY1hoR1JzenBoU0JLWnlXRTdrNnZpY056SVJDTVpPRVNmQ2FVZUE",
+    "CBMi6wFBVV95cUxONVZGOEVodEhSaU1nMW9YMDRvb0VwMHJ2VlRueXpzZEozZm9KRGs5M0tyNEVVSFZxakptaTlGaTZ1S2pKbWRMaERuOVhsZVJuOEJWdTdFV2NKVTk0WVdwSk1kc2pNeWU0TUtaWklqR0VJcWVkMmlDNjViaXZqenBQRUZQTUVhaXV3SFdhSDFJNmd0VFVObHZkZldsUThGd3JiYktMV3Vsb2Z6UlNmUFQtUmlwS0VicGZkOGpHMm1COElxTmlMcjAwVm5JOGpYT3VITjBvVkMxRWRQTWhQaXRoaHdLemhncHlIR0c4",
+    "CBMiZEFVX3lxTE5jcE4xbG44ajMtOHlNV0ctdzIyTnZ0endGdC1admY2U25xSjNtVkItVDhlY2twU1l5MU9MdHBNYzMyT2Q1MkVhdDA2bG9vcWhsbVJDYVBJN2hZanFTSGtCVVhYZGg"
   ],
   "deezer_artists": {
     "Ninho": {
@@ -981,6 +989,13 @@
         "Ninho": 1,
         "SDM": 3,
         "Leto": 7,
+        "Bouss": 1,
+        "Gazo": 1
+      }
+    },
+    "2026-12": {
+      "releases": 2,
+      "per_artist": {
         "Bouss": 1,
         "Gazo": 1
       }
