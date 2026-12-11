@@ -332,7 +332,8 @@
     "1145012121",
     "1158800421",
     "1017165831",
-    "1162378782"
+    "1162378782",
+    "1167400092"
   ],
   "titles": [
     "Ninho:mils4",
@@ -667,7 +668,8 @@
     "L2B:vod",
     "Gazo:nolove",
     "Tiakola:hello",
-    "Leto:4ever"
+    "Leto:4ever",
+    "Leto:seventeenroom"
   ],
   "videos": [],
   "news": [
@@ -1004,12 +1006,12 @@
       }
     },
     "2026-12": {
-      "releases": 4,
+      "releases": 5,
       "per_artist": {
         "Bouss": 1,
         "Gazo": 1,
         "Tiakola": 1,
-        "Leto": 1
+        "Leto": 2
       }
     }
   }
