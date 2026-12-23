@@ -337,7 +337,8 @@
     "1172071192",
     "1172071632",
     "1166978752",
-    "1170640162"
+    "1170640162",
+    "1173115982"
   ],
   "titles": [
     "Ninho:mils4",
@@ -677,7 +678,8 @@
     "Tiakola:festin",
     "Tiakola:toutvabien",
     "Leto:badwoman",
-    "Leto:hanskazan20"
+    "Leto:hanskazan20",
+    "Gazo:palantir"
   ],
   "videos": [],
   "news": [
@@ -1019,10 +1021,10 @@
       }
     },
     "2026-12": {
-      "releases": 9,
+      "releases": 10,
       "per_artist": {
         "Bouss": 1,
-        "Gazo": 1,
+        "Gazo": 2,
         "Tiakola": 3,
         "Leto": 4
       }
